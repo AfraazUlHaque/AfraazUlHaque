@@ -14,6 +14,10 @@ An artificial-life simulator where an automated "AI Scientist" runs experiments 
 `Python` `PyTorch` `FastAPI` `React` `TypeScript`
 <sub>The demo is on free hosting, so the first visit can take about a minute.</sub>
 
+### [Aegis](https://github.com/AfraazUlHaque/Aegis): incident triage and root-cause assistant
+An LLM agent that reads an error log, searches runbooks and past incidents, checks service dependencies and drafts a root-cause report. Evaluated on 100 sample incidents.
+`LangGraph` `Qdrant` `FastAPI` `Streamlit`
+
 ### [ZENORA](https://github.com/AfraazUlHaque/ZENORA): climate digital twin
 A proof of concept for Kerala and Tamil Nadu using a weighted graph neural network, live weather data and flood and drought risk views. Built for ISRO BAH 2026, where I led a team of four.
 `PyTorch` `GeoPandas` `FastAPI` `React` `Leaflet`
